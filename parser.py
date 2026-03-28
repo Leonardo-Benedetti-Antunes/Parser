@@ -33,6 +33,10 @@ PP -> P NP
 
 AdjP -> Adj
 AdjP -> Adj AdjP
+
+VP -> VP Conj VP
+VP -> VP PP
+NP -> Det N N
 """
 
 grammar = nltk.CFG.fromstring(NONTERMINALS + TERMINALS)
